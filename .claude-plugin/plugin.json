@@ -1,0 +1,7 @@
+{
+  "name": "error-handling-audit",
+  "description": "Find failures that nobody would notice, and prove them",
+  "version": "1.0.0",
+  "author": { "name": "Muhammad Anas" },
+  "license": "MIT"
+}
